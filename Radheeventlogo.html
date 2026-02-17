@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Radhe Events Logo</title>
+<style>
+body{
+    background:#0b0b0b;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+}
+
+/* Logo Box */
+.logo{
+    text-align:center;
+    color:white;
+}
+
+/* Golden Symbol */
+.symbol{
+    width:200px;
+    height:100px;
+    margin:auto;
+    position:relative;
+}
+
+.symbol::before{
+    content:"";
+    width:120px;
+    height:60px;
+    border:6px solid gold;
+    border-radius:50%;
+    position:absolute;
+    left:0;
+    top:20px;
+}
+
+.symbol::after{
+    content:"";
+    width:120px;
+    height:60px;
+    border:6px solid gold;
+    border-radius:50%;
+    position:absolute;
+    right:0;
+    top:20px;
+}
+
+/* R letter */
+.r{
+    font-size:60px;
+    color:gold;
+    font-weight:bold;
+    position:absolute;
+    left:80px;
+    top:20px;
+}
+
+/* RADHE */
+.radhe{
+    font-size:60px;
+    font-family:Georgia, serif;
+    font-weight:bold;
+    letter-spacing:4px;
+}
+
+/* EVENTS vertical */
+.events{
+    writing-mode:vertical-rl;
+    color:gold;
+    font-size:18px;
+    margin-left:5px;
+    display:inline-block;
+    vertical-align:middle;
+}
+</style>
+</head>
+
+<body>
+
+<div class="logo">
+
+    <div class="symbol">
+        <div class="r">R</div>
+    </div>
+
+    <div>
+        <span class="radhe">RADHE</span>
+        <span class="events">EVENTS</span>
+    </div>
+
+</div>
+
+</body>
+</html>
